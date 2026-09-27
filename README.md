@@ -6,6 +6,7 @@ A structured portfolio of analytics, machine learning, reporting, and dashboard 
 
 | Project | Focus | Files |
 |---|---|---|
+| [Real or Fake Job Postings](projects/real-fake-job-postings/) | Visual analysis of legitimate and fraudulent job listings | PDF and Word reports, Quarto/R source, and CSV dataset |
 | [FIFA Player Ratings](projects/fifa-player-ratings/) | Analysis of how age, potential, value, and preferred foot relate to overall ratings | R analysis and Word report |
 | [Mental Health Prediction](projects/mental-health-prediction/) | Digital transformation strategy for improving mental-health prediction | PDF report |
 | [Appointment Tracker](projects/appointment-tracker/) | Appointment tracking and reporting | Power BI dashboard |
