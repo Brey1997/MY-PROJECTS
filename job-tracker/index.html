@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Search Tracker — Brey Chihota</title>
+<meta name="robots" content="noindex">
+<style>
+:root{
+  --page:#f9f9f9; --surface:#ffffff; --ink:#191919; --ink2:#666666; --line:#e6e6e6; --grid:#efefef;
+  --bar:#257de0; --bar-hover:#1b64be;
+  --good:#0aac23; --warn:#fbb315; --crit:#dc3c3d; --neutral:#8a8a8a;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --page:#0b0b0b; --surface:#191919; --ink:#efefef; --ink2:#9c9c9c; --line:#2c2c2c; --grid:#262626;
+    --bar:#338ced; --bar-hover:#6aabf1; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:32px 20px 60px}
+header h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
+header p{margin:0;color:var(--ink2)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:24px 0}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.tile .k{color:var(--ink2);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.tile .v{font-size:28px;font-weight:650;margin-top:2px;font-variant-numeric:tabular-nums}
+.tile .s{color:var(--ink2);font-size:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:16px}
+.card h2{font-size:15px;margin:0 0 2px}
+.card .sub{color:var(--ink2);font-size:12px;margin:0 0 12px}
+#chart{position:relative}
+#chart svg{display:block;width:100%;height:auto;overflow:visible}
+.tick{fill:var(--ink2);font-size:11px}
+.gridline{stroke:var(--grid);stroke-width:1}
+.barrect{fill:var(--bar);cursor:default}
+.barrect.on{fill:var(--bar-hover)}
+.vlabel{fill:var(--ink);font-size:11px;font-variant-numeric:tabular-nums}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--surface);font-size:12px;padding:6px 8px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-110%);opacity:0;transition:opacity .1s}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filters input,.filters select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+.filters input{flex:1;min-width:200px}
+.count{color:var(--ink2);font-size:12px;align-self:center;margin-left:auto}
+.tablewrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--ink2);font-weight:600;font-size:12px;cursor:pointer;user-select:none;white-space:nowrap;position:sticky;top:0;background:var(--surface)}
+th[aria-sort="ascending"]::after{content:" ▲";font-size:9px}
+th[aria-sort="descending"]::after{content:" ▼";font-size:9px}
+td.date{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink2)}
+td.note{color:var(--ink2)}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;white-space:nowrap}
+.pill i{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;font-style:normal;font-size:10px;color:#fff}
+.st-Applied i{background:var(--neutral)}
+.st-Rejected i{background:var(--crit)}
+.st-Interviewing i,.st-Offer i{background:var(--good)}
+.st-Ready i{background:var(--warn);color:#0b0b0b}
+.st-Withdrawn i{background:var(--neutral)}
+footer{color:var(--ink2);font-size:12px;margin-top:24px}
+.x{font-size:11px;color:var(--ink2)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Job Search Tracker</h1>
+    <p id="meta">Loading…</p>
+  </header>
+
+  <section class="tiles" id="tiles" aria-label="Summary"></section>
+
+  <section class="card">
+    <h2>Applications per month</h2>
+    <p class="sub" id="chartsub"></p>
+    <div id="chart"><div class="tip" id="tip"></div></div>
+  </section>
+
+  <section class="card">
+    <h2>All applications</h2>
+    <p class="sub">Click a column to sort. "Undisclosed" means the job board's email did not name the employer.</p>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Search company or role" aria-label="Search">
+      <select id="fs" aria-label="Status"><option value="">All statuses</option></select>
+      <select id="fm" aria-label="Month"><option value="">All months</option></select>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr>
+          <th data-k="date">Date applied</th><th data-k="company">Company</th><th data-k="title">Role</th>
+          <th data-k="source">Source</th><th data-k="status">Status</th><th data-k="note">Latest update</th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer id="foot"></footer>
+</div>
+
+<script>
+const ICON={Applied:"•",Rejected:"✕",Interviewing:"★",Offer:"✓",Withdrawn:"–","Ready to Apply":"!"};
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let DATA=[],sortK="date",sortDir=-1;
+
+fetch("data/applications.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  DATA=d.applications;
+  const applied=DATA.filter(a=>a.status!=="Ready to Apply");
+  const n=f=>applied.filter(f).reduce((s,a)=>s+(a.count||1),0);
+  const total=n(()=>true), rej=n(a=>a.status==="Rejected"), intv=n(a=>a.status==="Interviewing"||a.status==="Offer");
+  const assess=applied.filter(a=>/Assessment/.test(a.note)).length, offers=n(a=>a.status==="Offer");
+  const responded=rej+intv+assess;
+  const last30=n(a=>a.date && (new Date(d.updated)-new Date(a.date))/864e5<=30);
+  document.getElementById("meta").textContent=`${d.owner} · Updated ${d.updated} · Goal: ${d.goal}`;
+  const tiles=[["Applications",total,"since Jan 2026"],["Last 30 days",last30,"applications"],
+    ["Interviews",intv,`+ ${assess} assessments`],["Offers",offers,"goal: 5"],["Rejections",rej,""],
+    ["Response rate",total?Math.round(responded/total*100)+"%":"–","any reply beyond confirmation"]];
+  document.getElementById("tiles").innerHTML=tiles.map(t=>`<div class="tile"><div class="k">${t[0]}</div><div class="v">${t[1]}</div><div class="s">${t[2]}</div></div>`).join("");
+  drawChart(applied);
+  const sts=[...new Set(DATA.map(a=>a.status))];
+  document.getElementById("fs").innerHTML+=sts.map(s=>`<option>${s}</option>`).join("");
+  const ms=[...new Set(DATA.filter(a=>a.date).map(a=>a.date.slice(0,7)))].sort().reverse();
+  document.getElementById("fm").innerHTML+=ms.map(m=>`<option value="${m}">${MON[+m.slice(5)-1]} ${m.slice(0,4)}</option>`).join("");
+  ["q","fs","fm"].forEach(id=>document.getElementById(id).addEventListener("input",render));
+  document.querySelectorAll("th").forEach(th=>th.addEventListener("click",()=>{
+    const k=th.dataset.k; sortDir=(sortK===k)?-sortDir:(k==="date"?-1:1); sortK=k; render();}));
+  const c=d.contractApplications;
+  document.getElementById("foot").innerHTML=`Not shown: about ${c.mercor} Mercor contract-project applications. Data comes from application confirmation and response emails, checked daily. Rows without a date had no reliable submission date.`;
+  render();
+}).catch(e=>{document.getElementById("meta").textContent="Could not load data/applications.json";});
+
+function drawChart(applied){
+  const by={}; let undated=0;
+  applied.forEach(a=>{ if(!a.date){undated+=a.count||1;return;} const m=a.date.slice(0,7); by[m]=(by[m]||0)+(a.count||1);});
+  const months=[]; const start=new Date("2026-01-01"); const endM=Object.keys(by).sort().pop();
+  for(let dt=new Date(start); ; dt.setMonth(dt.getMonth()+1)){ const k=dt.toISOString().slice(0,7); months.push(k); if(k>=endM) break; }
+  const vals=months.map(m=>by[m]||0), max=Math.max(...vals);
+  const top=Math.ceil(max/20)*20||10, W=1000,H=260,L=34,R=8,T=18,B=26, pw=W-L-R, ph=H-T-B, slot=pw/months.length, bw=Math.min(44,slot-2);
+  const y=v=>T+ph-(v/top)*ph;
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Bar chart of applications per month">`;
+  for(let g=0; g<=top; g+=top/4){ s+=`<line class="gridline" x1="${L}" x2="${W-R}" y1="${y(g)}" y2="${y(g)}"/><text class="tick" x="${L-6}" y="${y(g)+4}" text-anchor="end">${g}</text>`; }
+  const maxI=vals.indexOf(max), lastI=vals.length-1;
+  months.forEach((m,i)=>{ const v=vals[i], x=L+i*slot+(slot-bw)/2, h=Math.max(0,y(0)-y(v)), r=Math.min(4,h/2,bw/2);
+    if(v>0) s+=`<path class="barrect" data-i="${i}" d="M${x},${y(0)} V${y(v)+r} Q${x},${y(v)} ${x+r},${y(v)} H${x+bw-r} Q${x+bw},${y(v)} ${x+bw},${y(v)+r} V${y(0)} Z"/>`;
+    s+=`<rect data-i="${i}" class="hit" x="${L+i*slot}" y="${T}" width="${slot}" height="${ph}" fill="transparent"/>`;
+    s+=`<text class="tick" x="${L+i*slot+slot/2}" y="${H-8}" text-anchor="middle">${MON[+m.slice(5)-1]}</text>`;
+    if(i===maxI||i===lastI) s+=`<text class="vlabel" x="${x+bw/2}" y="${y(v)-5}" text-anchor="middle">${v}</text>`;
+  });
+  s+=`<line x1="${L}" x2="${W-R}" y1="${y(0)}" y2="${y(0)}" stroke="var(--ink2)" stroke-width="1"/></svg>`;
+  const box=document.getElementById("chart"), tip=document.getElementById("tip");
+  box.insertAdjacentHTML("beforeend",s);
+  const svg=box.querySelector("svg");
+  svg.querySelectorAll(".hit").forEach(h=>{
+    h.addEventListener("mousemove",e=>{ const i=+h.dataset.i, b=box.getBoundingClientRect();
+      svg.querySelectorAll(".barrect").forEach(p=>p.classList.toggle("on",+p.dataset.i===i));
+      tip.innerHTML=`<b>${MON[+months[i].slice(5)-1]} ${months[i].slice(0,4)}</b> · ${vals[i]} application${vals[i]===1?"":"s"}`;
+      tip.style.left=(e.clientX-b.left)+"px"; tip.style.top=(e.clientY-b.top)+"px"; tip.style.opacity=1; });
+    h.addEventListener("mouseleave",()=>{tip.style.opacity=0; svg.querySelectorAll(".barrect").forEach(p=>p.classList.remove("on"));});
+  });
+  document.getElementById("chartsub").textContent=`By date of confirmation email, 2026.${undated?` ${undated} applications without a reliable date are not plotted.`:""}`;
+}
+
+function render(){
+  const q=document.getElementById("q").value.toLowerCase(), fs=document.getElementById("fs").value, fm=document.getElementById("fm").value;
+  let r=DATA.filter(a=>(!q||(a.company+" "+a.title).toLowerCase().includes(q))&&(!fs||a.status===fs)&&(!fm||(a.date||"").startsWith(fm)));
+  r.sort((a,b)=>{ const A=(a[sortK]||""), B=(b[sortK]||""); if(!A&&B) return 1; if(A&&!B) return -1; return A<B?-sortDir:A>B?sortDir:0;});
+  document.querySelectorAll("th").forEach(th=>th.setAttribute("aria-sort",th.dataset.k===sortK?(sortDir>0?"ascending":"descending"):"none"));
+  document.getElementById("rows").innerHTML=r.map(a=>{
+    const cls="st-"+a.status.split(" ")[0];
+    const multi=a.count>1?` <span class="x">(${a.count} roles)</span>`:"";
+    return `<tr><td class="date">${esc(a.date)||"—"}</td><td>${esc(a.company)}</td><td>${esc(a.title)}${multi}</td><td>${esc(a.source)}</td>
+    <td><span class="pill ${cls}"><i aria-hidden="true">${ICON[a.status]||"•"}</i>${esc(a.status)}</span></td><td class="note">${esc(a.note)}</td></tr>`;}).join("");
+  document.getElementById("count").textContent=`${r.length} of ${DATA.length} rows`;
+}
+</script>
+</body>
+</html>
