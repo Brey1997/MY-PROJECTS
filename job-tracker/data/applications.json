@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-11",
  "owner": "Tazvitya (Brey) Chihota",
  "goal": "5 offers in 2 months",
  "contractApplications": {
@@ -1056,6 +1056,36 @@
    "status": "Applied",
    "count": 1,
    "note": "Assessment requested 2026-12-09"
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Range",
+   "title": "Investment Analyst",
+   "jobId": "Handshake 11907924",
+   "source": "Ashby",
+   "status": "Applied",
+   "count": 1,
+   "note": "Confirmation did not name the role"
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Range",
+   "title": "Investment Operations Associate",
+   "jobId": "",
+   "source": "Ashby",
+   "status": "Applied",
+   "count": 1,
+   "note": "Confirmation did not name the role"
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Range",
+   "title": "Role not named in email",
+   "jobId": "",
+   "source": "Ashby",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
   },
   {
    "date": "",
