@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "owner": "Tazvitya (Brey) Chihota",
  "goal": "5 offers in 2 months",
  "contractApplications": {
@@ -1903,6 +1903,16 @@
    "title": "Business and Financial Analyst, Digital Banking",
    "jobId": "",
    "source": "Indeed",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-16",
+   "company": "WestProp Holdings Group",
+   "title": "AI Manager",
+   "jobId": "",
+   "source": "WestProp careers",
    "status": "Applied",
    "count": 1,
    "note": ""
