@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "owner": "Tazvitya (Brey) Chihota",
  "goal": "5 offers in 2 months",
  "contractApplications": {
@@ -1913,6 +1913,16 @@
    "title": "AI Manager",
    "jobId": "",
    "source": "WestProp careers",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-17",
+   "company": "Walleye Capital",
+   "title": "Role not named",
+   "jobId": "",
+   "source": "Greenhouse",
    "status": "Applied",
    "count": 1,
    "note": ""
