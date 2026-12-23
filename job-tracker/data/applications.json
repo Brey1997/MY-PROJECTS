@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "owner": "Tazvitya (Brey) Chihota",
  "goal": "5 offers in 2 months",
  "contractApplications": {
@@ -1943,6 +1943,236 @@
    "title": "Client Quantitative Analyst I",
    "jobId": "26036939",
    "source": "Bank of America careers",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "company": "Orion Group",
+   "title": "Role not named",
+   "jobId": "",
+   "source": "Greenhouse",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "company": "Judi Health",
+   "title": "Role not named",
+   "jobId": "",
+   "source": "Greenhouse",
+   "status": "Applied",
+   "count": 2,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "company": "Veracyte",
+   "title": "Business Process Analyst, Healthcare Revenue Cycle Management",
+   "jobId": "",
+   "source": "Veracyte careers",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "company": "APEC Group",
+   "title": "Business Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "company": "CSI Professionals",
+   "title": "Business/Financial Analyst (Entry Level)",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "company": "Güntner",
+   "title": "Business Transformation Specialist",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "company": "Globaltekforcecom Inc",
+   "title": "Junior to Mid Level IT Business Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "company": "Beacon Hill Staffing Group",
+   "title": "Senior Financial Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "company": "Magna Castings North America",
+   "title": "Business Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "company": "RIZEUP Technology Training LLC",
+   "title": "DHCF Business Systems Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "company": "Teachers Retirement System of Georgia",
+   "title": "Senior Systems Analyst - Microsoft Business Central",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "company": "California Federal Credit Union",
+   "title": "Business Analyst (Glendale)",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "company": "Technology Talent Network LLC",
+   "title": "Data Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "company": "Technology Talent Network LLC",
+   "title": "Business Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-23",
+   "company": "The Verity Group",
+   "title": "Senior FP&A & Business Intelligence Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-23",
+   "company": "Beal Service Corporation",
+   "title": "Sr. Financial Analyst - Data & Automation (Accounting)",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-23",
+   "company": "Masai Technologies Corporation",
+   "title": "Data Migration Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-23",
+   "company": "WL Plastics LLC",
+   "title": "Financial Analyst I - Fort Worth, Texas",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-23",
+   "company": "Cholla Petroleum Inc.",
+   "title": "Financial Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-23",
+   "company": "Matheson Financial Advisors",
+   "title": "Valuation & Investment Banking Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-23",
+   "company": "Ensisinfo Inc",
+   "title": "Financial Business Analyst (W2 only)",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-23",
+   "company": "Pointwest Technologies Corp",
+   "title": "Business Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-23",
+   "company": "USHP",
+   "title": "Sr. FP&A Analyst - Healthcare",
+   "jobId": "",
+   "source": "BambooHR",
    "status": "Applied",
    "count": 1,
    "note": ""
