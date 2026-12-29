@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "owner": "Tazvitya (Brey) Chihota",
  "goal": "5 offers in 2 months",
  "contractApplications": {
-  "mercor": 95,
+  "mercor": 97,
   "note": "Mercor project applications (contract work), counted separately"
  },
  "applications": [
@@ -2193,6 +2193,226 @@
    "title": "Financial Analyst III",
    "jobId": "ARJ/377",
    "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "Pioneering Evolution LLC",
+   "title": "Junior Financial Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter / ADP",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "Heritage Operating LLC",
+   "title": "Senior Financial Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter / ADP",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "Voltera Power",
+   "title": "FP&A Associate",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "Mano Lani LLC",
+   "title": "Financial Analyst II - Audit",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "Evolver",
+   "title": "Data Gathering Support Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "Fisher Financial Services",
+   "title": "Financial Services Operations Manager - Remote",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "RIZEUP Technology Training LLC",
+   "title": "DLCP Business Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "Aston Carter",
+   "title": "Business Development Manager",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "Kay Search Group",
+   "title": "Senior Client Billing & Revenue Specialist",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "Mb Staffing Services LLC",
+   "title": "Medicaid Coder and Reimbursement Analyst",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "Insight Global",
+   "title": "Revenue Integrity Data Analyst I",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "St. Ann's Center for Children, Youth and Families",
+   "title": "Senior Development Manager",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "Unity Health Care",
+   "title": "Medical Billing Supervisor",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "NCIA",
+   "title": "Accounts Payable Specialist",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "New York Life",
+   "title": "Experienced Financial Professional",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "Lane Marketing Group",
+   "title": "Data Entry Specialist",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "The Broker Group",
+   "title": "Entry Level Financial Professional",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "Edgewater Federal Solutions, Inc.",
+   "title": "Financial Analyst (Hybrid)",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "SS&C Technologies",
+   "title": "Pharmacy Rebate / Network Financial Analyst",
+   "jobId": "",
+   "source": "Workday",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "Franklin Templeton",
+   "title": "Investment Risk Analyst",
+   "jobId": "870285",
+   "source": "Franklin Templeton careers",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "ARES Corporation",
+   "title": "Financial Analyst",
+   "jobId": "",
+   "source": "ADP",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "company": "Mission Lane",
+   "title": "Senior Financial Analyst, Financial Planning & Analysis",
+   "jobId": "",
+   "source": "Mission Lane careers",
    "status": "Applied",
    "count": 1,
    "note": ""
