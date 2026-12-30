@@ -10,7 +10,7 @@ A structured portfolio of analytics, machine learning, reporting, and dashboard 
 | [FIFA Player Ratings](projects/fifa-player-ratings/) | Analysis of how age, potential, value, and preferred foot relate to overall ratings | R analysis and Word report |
 | [Mental Health Prediction](projects/mental-health-prediction/) | Digital transformation strategy for improving mental-health prediction | PDF report |
 | [Appointment Tracker](projects/appointment-tracker/) | Appointment tracking and reporting | Power BI dashboard |
-| [Job Tracker](projects/job-tracker/) | Job application tracking and reporting | Power BI dashboard |
+| [Job Tracker (live site)](https://brey1997.github.io/MY-PROJECTS/job-tracker/) | Job application tracking and reporting, updated daily from email confirmations | [Live web dashboard](https://brey1997.github.io/MY-PROJECTS/job-tracker/) ([source](job-tracker/)) and [Power BI dashboard](projects/job-tracker/) |
 | [Garment Factory Machine Learning](projects/garment-factory-machine-learning/) | Machine-learning analysis of garment-factory data | Quarto analysis |
 | [US Mortgage Rates](projects/us-mortgage-rates/) | Analysis and presentation about mortgage rates in the United States | PowerPoint presentation |
 | [Salaries Dashboard](projects/salaries-dashboard/) | Salary analysis and reporting | Power BI dashboard |

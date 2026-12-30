@@ -1,5 +1,7 @@
 # Job Search Tracker
 
+Live site: https://brey1997.github.io/MY-PROJECTS/job-tracker/
+
 A one-page dashboard of Brey Chihota's 2026 job applications, published with GitHub Pages.
 
 - `index.html`: the dashboard (summary tiles, applications per month, searchable and sortable table).
