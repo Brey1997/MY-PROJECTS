@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "owner": "Tazvitya (Brey) Chihota",
  "goal": "5 offers in 2 months",
  "contractApplications": {
@@ -1138,7 +1138,7 @@
    "note": "Rejected 2026-10-16"
   },
   {
-   "date": "",
+   "date": "2026-10-17",
    "company": "Humana",
    "title": "Applications incl. R-421623 Transformation Strategy Lead",
    "jobId": "R-421623",
@@ -1148,7 +1148,7 @@
    "note": "Rejected 2026-10-19"
   },
   {
-   "date": "",
+   "date": "2026-10-17",
    "company": "Humana",
    "title": "Analyst, Corporate Development and Venture Capital",
    "jobId": "R-427396",
@@ -1158,7 +1158,7 @@
    "note": "Rejected 2026-10-20"
   },
   {
-   "date": "",
+   "date": "2026-10-17",
    "company": "Humana",
    "title": "Financial Analyst",
    "jobId": "R-428130",
@@ -1188,7 +1188,7 @@
    "note": "Rejected 2026-11-30"
   },
   {
-   "date": "",
+   "date": "2026-08-06",
    "company": "Tetratech Consulting",
    "title": "Web3 Hedge Fund Analyst",
    "jobId": "",
@@ -1848,34 +1848,34 @@
    "note": ""
   },
   {
-   "date": "",
+   "date": "2026-11-14",
    "company": "Ironsite.ai",
    "title": "Construction Data Analyst",
    "jobId": "Handshake 11824534",
    "source": "Handshake",
-   "status": "Ready to Apply",
+   "status": "Applied",
    "count": 1,
-   "note": "Tailored documents prepared; submission not confirmed"
+   "note": ""
   },
   {
-   "date": "",
+   "date": "2026-11-14",
    "company": "Stonepeak",
    "title": "Investment Analyst - Private Credit",
    "jobId": "Handshake 11876041",
    "source": "Handshake",
-   "status": "Ready to Apply",
+   "status": "Applied",
    "count": 1,
-   "note": "Tailored documents prepared; submission not confirmed"
+   "note": ""
   },
   {
-   "date": "",
+   "date": "2026-11-15",
    "company": "IFC (World Bank Group)",
    "title": "Finance Officer",
    "jobId": "req39294",
    "source": "World Bank careers",
-   "status": "Ready to Apply",
+   "status": "Applied",
    "count": 1,
-   "note": "Tailored documents prepared; submission not confirmed"
+   "note": ""
   },
   {
    "date": "",
@@ -2413,6 +2413,456 @@
    "title": "Senior Financial Analyst, Financial Planning & Analysis",
    "jobId": "",
    "source": "Mission Lane careers",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-02-16",
+   "company": "Lenmar Consulting Inc",
+   "title": "Entry Level Brokerage / Trading Operations Analysts",
+   "jobId": "LinkedIn 4329047429",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-04-22",
+   "company": "LHH",
+   "title": "Accounting Associate",
+   "jobId": "LinkedIn 4404210769",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-04-25",
+   "company": "Unisys",
+   "title": "Data Governance Analyst",
+   "jobId": "LinkedIn 4396665112",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-04-28",
+   "company": "Robert Half",
+   "title": "Claims Analyst",
+   "jobId": "LinkedIn 4391879492",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-05-02",
+   "company": "Compunnel Inc.",
+   "title": "Fixed Income Operations Analyst",
+   "jobId": "BARDC5794368",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-05-02",
+   "company": "The Office of the Chief Financial Officer (OCFO)",
+   "title": "Debt Collector",
+   "jobId": "LinkedIn 4397956279",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-05-02",
+   "company": "Selby Jennings",
+   "title": "Market Risk Analyst",
+   "jobId": "LinkedIn 4403445981",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-05-22",
+   "company": "Crossing Hurdles",
+   "title": "Data Annotator (Remote)",
+   "jobId": "LinkedIn 4416529784",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-05-25",
+   "company": "Undisclosed (via LinkedIn / Broadbean)",
+   "title": "Supply Chain Data Analyst",
+   "jobId": "JN-052026-493676",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "",
+   "company": "The Home Depot",
+   "title": "Analytics/Data Science Master's Level Internship (Remote)",
+   "jobId": "Req125243",
+   "source": "Home Depot careers (Workday)",
+   "status": "Rejected",
+   "count": 1,
+   "note": "Rejected 2026-06-18"
+  },
+  {
+   "date": "2026-06-19",
+   "company": "World Bank Group",
+   "title": "AI Governance Analyst (IT Program Analyst)",
+   "jobId": "req37260",
+   "source": "World Bank careers",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-06-28",
+   "company": "LHH",
+   "title": "Finance Associate (second posting)",
+   "jobId": "LinkedIn 4424127567",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-06-28",
+   "company": "Selby Jennings",
+   "title": "Corporate Development Lead",
+   "jobId": "LinkedIn 4430630737",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-06-28",
+   "company": "Selby Jennings",
+   "title": "Private Equity Associate (Annapolis)",
+   "jobId": "LinkedIn 4419210051",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-06-28",
+   "company": "Piper Maddox",
+   "title": "Investment Analyst",
+   "jobId": "LinkedIn 4415684313",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-06-28",
+   "company": "TeleSolv Consulting",
+   "title": "Financial Records Analyst",
+   "jobId": "LinkedIn 4416573307",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-07-01",
+   "company": "Crossing Hurdles",
+   "title": "Private Equity Analyst (Remote)",
+   "jobId": "LinkedIn 4425232722",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-07-03",
+   "company": "Chesapeake Search Partners",
+   "title": "Investment Operations Analyst",
+   "jobId": "LinkedIn 4431523071",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-07-08",
+   "company": "Selby Jennings",
+   "title": "Corporate Development Associate",
+   "jobId": "LinkedIn 4434858747",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-07-08",
+   "company": "Lumen Solutions Group Inc.",
+   "title": "Claims Analyst",
+   "jobId": "LinkedIn 4434572622",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-07-12",
+   "company": "EagleBank",
+   "title": "Special Assets Loss Mitigation & Recovery Specialist",
+   "jobId": "",
+   "source": "EagleBank careers (iCIMS)",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-07-12",
+   "company": "EagleBank",
+   "title": "C&I Relationship Manager III",
+   "jobId": "",
+   "source": "EagleBank careers (iCIMS)",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-07-12",
+   "company": "EagleBank",
+   "title": "General application (Career Opportunities, July)",
+   "jobId": "",
+   "source": "EagleBank careers (iCIMS)",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-07-22",
+   "company": "Ames Watson",
+   "title": "Investment Associate (second posting)",
+   "jobId": "LinkedIn 4438635956",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-07-22",
+   "company": "Chesapeake Search Partners",
+   "title": "Private Equity Associate",
+   "jobId": "LinkedIn 4440173350",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-07-25",
+   "company": "Lenmar Consulting Inc",
+   "title": "Data Analytics Analyst - Private Credit / Equity",
+   "jobId": "LinkedIn 4444386372",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-07-25",
+   "company": "Lenmar Consulting Inc",
+   "title": "IFRS Lending Analyst (New York)",
+   "jobId": "LinkedIn 4441110058",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-07-25",
+   "company": "Lenmar Consulting Inc",
+   "title": "IFRS Lending Analyst (Baltimore)",
+   "jobId": "LinkedIn 4440794895",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-07-27",
+   "company": "Lenmar Consulting Inc",
+   "title": "Entry Level Brokerage / Trading Operations Analysts (reposting)",
+   "jobId": "LinkedIn 4434199993",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-07-27",
+   "company": "Talently",
+   "title": "Investment Associate",
+   "jobId": "LinkedIn 4444710901",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-07-29",
+   "company": "World Bank Group",
+   "title": "Operations Analyst",
+   "jobId": "req37900",
+   "source": "World Bank careers",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-07-31",
+   "company": "Tucker's Farm Corporation",
+   "title": "Private Equity Analyst",
+   "jobId": "LinkedIn 4443550552",
+   "source": "LinkedIn",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-08-02",
+   "company": "World Bank Group",
+   "title": "Business Process Analyst",
+   "jobId": "req37919",
+   "source": "World Bank careers",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-10-06",
+   "company": "Undisclosed (via ADP)",
+   "title": "Role not named in email",
+   "jobId": "",
+   "source": "ADP",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-10-16",
+   "company": "World Bank Group (IFC)",
+   "title": "Associate Risk Officer - Credit & Counterparty Risk",
+   "jobId": "req38733",
+   "source": "World Bank careers",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-11-18",
+   "company": "Oscar Health",
+   "title": "Roles not named in email (3 applications)",
+   "jobId": "",
+   "source": "Greenhouse",
+   "status": "Applied",
+   "count": 3,
+   "note": ""
+  },
+  {
+   "date": "2026-11-30",
+   "company": "World Bank Group (MIGA)",
+   "title": "Financial Analyst",
+   "jobId": "req39611",
+   "source": "World Bank careers",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-07",
+   "company": "World Bank Group",
+   "title": "ET Consultant, Portfolio Analyst",
+   "jobId": "req39716",
+   "source": "World Bank careers",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Rhode River Marina Inc",
+   "title": "Account Payable Clerk",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Capitol Trucking & Logistics LLC",
+   "title": "Billing Specialist",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Undisclosed (via ZipRecruiter)",
+   "title": "Billing & Accounting Assistant",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Circuit Court for Baltimore City",
+   "title": "Accounting Assistant",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Emerge",
+   "title": "Accountant",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Strategic Capacity Group Inc",
+   "title": "Finance and Operation Coordinator",
+   "jobId": "",
+   "source": "ZipRecruiter",
+   "status": "Applied",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Level One Personnel",
+   "title": "Hybrid Accounts Receivable",
+   "jobId": "",
+   "source": "ZipRecruiter",
    "status": "Applied",
    "count": 1,
    "note": ""
